@@ -1,0 +1,10 @@
+{
+  "versionName": "3.4.45",
+  "versionCode": 79,
+  "size": 1486036,
+  "sha1": "49a747ca48c44e8ea477af8d9bd45129f329e01a",
+  "downloadUrl": "https://aka.doubaocdn.com/s/3mtNAnzjST",
+  "mirrorUrl": "https://gitee.com/cold-strange/EasyTouch-M3/releases/download/v3.4.45/EasyTouchM3-v3.4.45.apk",
+  "minSupportVersionCode": 0,
+  "notes": "Studio 三点菜单删掉导入主题空壳项；加载慢不再自动跳浏览器；设置页新增下载目录；旧内核 WebView 提示"
+}
