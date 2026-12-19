@@ -76,11 +76,12 @@
 
 ## GitHub 回放进度
 
-按 v3.0.0 → 最新版顺序补 Releases。已发布：
+已补齐 v3.0.0 → v3.4.45：
 
 - `v3.0.0`——附件 `EasyTouchM3-v3.0.0.apk` 与 `EasyTouchM3-legacy-v1.0.0-v2.9.0.zip`（含 v1.0.0～v2.9.0 共 10 个旧构建）。
+- `v3.1.0`～`v3.4.45`——46 个 tag 与 Release，各附对应 `EasyTouchM3-v<版本>.apk`，共 46 个 APK 附件。
 
-其余版本的 tag 与附件陆续补上；安装包始终可从 CDN `https://aka.doubaocdn.com/s/3mtNAnzjST` 取得，不依赖哪个平台先发完。
+安装包也可从 CDN `https://aka.doubaocdn.com/s/3mtNAnzjST` 取得。
 
 ## 许可
 
