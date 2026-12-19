@@ -40,7 +40,7 @@
 | 3.4.40 | 74 | 1,477,844 B | `3c201b5c` | 提示卡手绘关闭与打开目录 |
 | 3.4.39 | 73 | 1,473,748 B | `d1fc5960` | 按钮组收起与拖动 |
 
-更早版本见 Gitee 的 `CHANGELOG.md`，或下载 v3.0.0 Release 里的 `EasyTouchM3-legacy-v1.0.0-v2.9.0.zip`。
+更早版本见本仓库 `CHANGELOG.md`（含全 65 版 APK 代码逆向对比：新增/移除的类、方法、权限、组件、资源与文案），或下载 v3.0.0 Release 里的 `EasyTouchM3-legacy-v1.0.0-v2.9.0.zip`。
 
 ## 更新检查
 
