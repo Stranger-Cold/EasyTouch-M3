@@ -15,7 +15,7 @@
 > **镜像说明**
 >
 > 本仓库是 `EasyTouch-M3` 的 GitHub 镜像。主仓库在 Gitee（`cold-strange/EasyTouch-M3`），版本号、安装包与完整日志以 Gitee 为准。
-> 下载不经本仓库，走 CDN；GitHub Releases 按 v3.0.0 → 最新版顺序逐步补齐，v3.0.0 那一版的附件里附带 v1.0.0～v2.9.0 全部历史构建的 zip。
+> 下载可直接走本仓库 Releases（v3.0.0 → v3.4.45 已补齐）；v3.0.0 那一版的附件里附带 v1.0.0～v2.9.0 全部历史构建的 zip。
 > 包名与旧版 EasyTouch（`com.shere.assistivetouch`，竞技世界发行）不同，本项目是非官方重制，只沿用了「悬浮球 + 九宫格面板」的交互形态。
 
 ## 项目简介
